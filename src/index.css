@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-heritage-paper: #FDFBF7;
+  --color-heritage-ink: #2D2D2D;
+  --color-heritage-red: #A12D2E;
+  --color-heritage-gold: #D4AF37;
+  --color-heritage-gold-dark: #B38F2E;
+}
+
+@layer base {
+  body {
+    @apply bg-heritage-paper text-heritage-ink font-sans antialiased;
+  }
+}
+
+.heritage-card {
+  @apply bg-white border-2 border-[#E5E0D5] rounded-xl shadow-sm;
+}
+
+.heritage-quiz-card {
+  @apply bg-white border-2 border-[#E5E0D5] rounded-3xl shadow-md;
+}
+
+.heritage-input {
+  @apply w-full px-4 py-3 bg-white border-2 border-[#E5E0D5] rounded-lg outline-none focus:border-heritage-red transition-all;
+}
+
+.heritage-button {
+  @apply px-8 py-3 bg-heritage-red text-white rounded-lg font-bold shadow-lg hover:bg-[#8B2526] active:scale-95 transition-all disabled:opacity-50;
+}
+
+.heritage-button-gold {
+  @apply px-8 py-3 bg-heritage-gold text-white font-bold rounded-xl shadow-lg shadow-heritage-gold/30 hover:scale-105 active:scale-95 transition-transform uppercase tracking-wider;
+}
+
+.heritage-button-secondary {
+  @apply px-8 py-3 border-2 border-heritage-gold text-heritage-gold rounded-lg font-bold hover:bg-heritage-gold hover:text-white transition-all;
+}
+
+.option-button {
+  @apply flex items-center p-5 rounded-2xl border-2 border-[#E5E0D5] hover:border-heritage-red hover:bg-[#FDF2F2] transition-all text-left;
+}
+
+.option-index {
+  @apply w-12 h-12 bg-heritage-gold/20 rounded-xl flex items-center justify-center font-black text-heritage-red border-2 border-heritage-gold/30 group-hover:bg-heritage-red group-hover:text-white group-hover:border-heritage-red transition-all shadow-sm;
+}
+
+.progress-square {
+  @apply aspect-square rounded flex items-center justify-center font-bold transition-all;
+}
+
+.progress-square-active {
+  @apply bg-heritage-red border-2 border-heritage-red text-white ring-4 ring-heritage-red/20;
+}
+
+.progress-square-done {
+  @apply bg-green-100 border-2 border-green-500 text-green-700;
+}
+
+.progress-square-todo {
+  @apply bg-white border-2 border-[#E5E0D5] text-[#E5E0D5];
+}
